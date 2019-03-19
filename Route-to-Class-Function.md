@@ -8,7 +8,7 @@ class myClass {
 }
 
 $route = [
-  "/functionInClass" => !myClass@functionInClass'
+  "/functionInClass" => '!myClass@functionInClass'
 ];
 
 ```
@@ -31,7 +31,7 @@ class myClass {
 // Index file
 
 $route = [
-  "/functionInClass" => !myNameSpace\myClass@functionInClass'
+  "/functionInClass" => '!myNameSpace\myClass@functionInClass'
 ];
 
 ```
