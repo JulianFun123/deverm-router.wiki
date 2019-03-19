@@ -4,5 +4,7 @@ The Index.php have to be like this!
 <?php
 require "../app/route.php";
 require "../devermrouter/route.php";
-route();
+$router = new router($templates_dir, $views_dir);
+$router->set($route);
+$router->route();
 ```
