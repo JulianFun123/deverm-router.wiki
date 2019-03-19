@@ -5,11 +5,18 @@ _Min. Deverm-Router-1.2_
 
 ```php
 
+$route = [
+  "/requestMethodExample" =>  "RMExampleGet.php"
+];
+
+
 $requestMethod = [   
   "/requestMethodExample"=>[
     "post"=>"RMExample.php"
   ]
 ];
+
+$router->set($route);
 
 $router->setRequestMethods($requestMethod);
 ```
