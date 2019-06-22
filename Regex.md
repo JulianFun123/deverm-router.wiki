@@ -1,5 +1,5 @@
 ```
-The Devermrouter has got regex support since version 2
+The Devermrouter has got regex support since version 2.0
 ```
 
 # Regex
