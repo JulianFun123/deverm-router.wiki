@@ -57,7 +57,7 @@ $templates_dir = "../views/templates/";
 $route = [
   "/"                      =>   "homepage.php",
   "/about"                 =>   "about.php",
-  "/custom/[getit][url]"   =>   "customtest.php",
+  "/custom/(.*)"           =>   "customtest.php",
   "@__404__@"              =>   "404.php"
 ];
 ```
@@ -66,9 +66,9 @@ $route = [
 
 ```php
 require "../app/route.php";
-require "../devermrouter/route.php";
+require "../devermrouter/Router.php";
 
-$router = new router($template, $views_dir);
+$router = new Router($template, $views_dir);
 $router->set($route);
 $router->route();
 ```
